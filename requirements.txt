@@ -1,0 +1,11 @@
+cohere==7.0.8
+faster-whisper
+RealtimeTTS==0.7.3
+pyttsx3==2.99
+PyAudio==0.2.14
+sounddevice
+soundfile
+audioop-lts
+pydub==0.25.1
+numpy
+torch
